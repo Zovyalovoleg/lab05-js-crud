@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Форма елемента | JS CRUD</title>
+  <link rel="stylesheet" href="../styles/style.css">
+</head>
+<body data-page="form">
+  <header class="page-header">
+    <div class="top-bar">
+      <h1>Форма створення / редагування</h1>
+      <nav class="top-nav">
+        <a href="../index.html">Головна</a>
+        <a href="catalog.html">Каталог</a>
+        <a class="active" href="item-form.html">Створити елемент</a>
+        <a href="about/index.html">Про сайт</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="content-card">
+      <div class="page-status" id="status"></div>
+      <form id="item-form" class="form-grid">
+        <input type="hidden" id="item-id" name="id">
+
+        <label>
+          <span>Назва</span>
+          <input type="text" id="title" name="title" required>
+        </label>
+
+        <label>
+          <span>Опис</span>
+          <textarea id="description" name="description" rows="4" required></textarea>
+        </label>
+
+        <label>
+          <span>Ціна</span>
+          <input type="number" id="price" name="price" step="0.01" min="0" required>
+        </label>
+
+        <div class="form-actions">
+          <button type="submit" class="button">Зберегти</button>
+          <a class="button button-secondary" href="catalog.html">Скасувати</a>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <script src="../js/api.js"></script>
+  <script src="../js/ui.js"></script>
+  <script src="../js/form.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

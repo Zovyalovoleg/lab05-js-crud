@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог | JS CRUD</title>
+  <link rel="stylesheet" href="../styles/style.css">
+</head>
+<body data-page="catalog">
+  <header class="page-header">
+    <div class="top-bar">
+      <h1>Мій проект</h1>
+      <nav class="top-nav">
+        <a href="../index.html">Головна</a>
+        <a class="active" href="catalog.html">Каталог</a>
+        <a href="item-form.html">Створити елемент</a>
+        <a href="about/index.html">Про сайт</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="content-card">
+      <div class="page-title-group">
+        <h2>Список проєктів</h2>
+        <div class="toolbar">
+          <label class="toolbar-control">
+            Пошук
+            <input id="search-input" type="text" placeholder="Назва або опис...">
+          </label>
+          <label class="toolbar-control">
+            Сортувати
+            <select id="sort-select">
+              <option value="title">За назвою</option>
+              <option value="priceAsc">За ціною ↑</option>
+              <option value="priceDesc">За ціною ↓</option>
+            </select>
+          </label>
+          <label class="toolbar-control">
+            Фільтр
+            <select id="filter-select">
+              <option value="all">Усі</option>
+              <option value="budget">До 5000</option>
+              <option value="medium">5000–15000</option>
+              <option value="premium">Понад 15000</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <div class="page-status" id="status"></div>
+
+      <div class="card-grid" id="item-list"></div>
+
+      <div class="pagination">
+        <button class="button button-secondary" id="prev-page" type="button">Попередня</button>
+        <span id="page-info">Сторінка 1</span>
+        <button class="button button-secondary" id="next-page" type="button">Наступна</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="../js/api.js"></script>
+  <script src="../js/ui.js"></script>
+  <script src="../js/catalog.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

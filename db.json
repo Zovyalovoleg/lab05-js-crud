@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "title": "Landing Page для курсів",
+      "description": "Одинсторінковий сайт з адаптивною версткою для онлайн-школи.",
+      "category": "Frontend",
+      "tags": ["Frontend", "UX"],
+      "price": 1800
+    },
+    {
+      "id": 2,
+      "title": "CRM для студентів",
+      "description": "Система управління заявками та студентською інформацією.",
+      "category": "Backend",
+      "tags": ["Backend", "Процеси"],
+      "price": 2500
+    },
+    {
+      "id": 3,
+      "title": "Мобільний додаток",
+      "description": "Програма для швидкого обліку завдань та нагадувань.",
+      "category": "Mobile",
+      "tags": ["Mobile", "UI"],
+      "price": 3000
+    },
+    {
+      "id": 4,
+      "title": "Інтернет-магазин",
+      "description": "Онлайн-магазин із каталогом товарів і кошиком покупок.",
+      "category": "E-commerce",
+      "tags": ["E-commerce", "Оплата"],
+      "price": 2200
+    },
+    {
+      "id": 5,
+      "title": "API для аналітики",
+      "description": "REST API для збирання та аналізу поведінки користувачів.",
+      "category": "API",
+      "tags": ["API", "Дані"],
+      "price": 1500
+    },
+    {
+      "id": 6,
+      "title": "Блог про подорожі",
+      "description": "Креативний блог з маршрутами, фото і порадами мандрівникам.",
+      "category": "Content",
+      "tags": ["Content", "Story"],
+      "price": 900
+    }
+  ]
+}
